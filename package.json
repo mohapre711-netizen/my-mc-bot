@@ -1,0 +1,13 @@
+{
+  "name": "my-mc-bot",
+  "version": "1.0.0",
+  "description": "Minecraft AFK Bot with Telegram Bridge",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.20.0",
+    "telegraf": "^4.16.3"
+  }
+}
